@@ -38,8 +38,8 @@ Two of the 21 cancer folders under `discovery/` are not in the analysis: `TARGET
 ## Environment
 
 ```bash
-conda env create -f environment.yml -n mpm
-conda activate mpm
+conda env create -f environment.yml -n SplitChiFS_env
+conda activate SplitChiFS_env
 ```
 
 Every script uses `$PYTHON` when it is set, and otherwise the `python3` (or `python`) on `PATH`. The
